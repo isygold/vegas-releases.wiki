@@ -2,7 +2,7 @@
 
 **Every VEGAS build and artifact (including `vegas-config-*` `dxvk.conf`) is stationed on the development repo BEFORE it becomes a release.**
 
-- **Development repo (all builds, artifacts, Actions runs):** https://github.com/isygold/Vegas
+- **Source repo (all builds, artifacts, Actions runs):** https://github.com/isygold/Vegas
   - Actions tab → artifact list (`dxvk-<sha>`, `wcp-vegas-*`, `wcp-dxvk-*`, `vegas-config-*`)
 - **This repo (vegas-releases):** only the promoted, published releases
 
