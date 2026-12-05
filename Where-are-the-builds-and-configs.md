@@ -2,7 +2,7 @@
 
 **Every VEGAS build and artifact (including `vegas-config-*` `dxvk.conf`) is stationed on the development repo BEFORE it becomes a release.**
 
-- **Development repo (all builds, artifacts, Actions runs):** https://github.com/isygold/Vegas-Private
+- **Development repo (all builds, artifacts, Actions runs):** https://github.com/isygold/Vegas
   - Actions tab → artifact list (`dxvk-<sha>`, `wcp-vegas-*`, `wcp-dxvk-*`, `vegas-config-*`)
 - **This repo (vegas-releases):** only the promoted, published releases
 
@@ -11,6 +11,6 @@ Config artifacts (`vegas-config-*`) are uploaded as GitHub Actions artifacts by 
 
 ## Downloads workaround
 If the artifact you need is missing from a release on this repo:
-1. Go to https://github.com/isygold/Vegas-Private/actions/workflows/wcpbuild.yml
+1. Go to https://github.com/isygold/Vegas/actions/workflows/wcpbuild.yml
 2. Open the most recent successful **WCP Build** run
 3. Download the `vegas-config-*` (or `wcp-*`) artifact from the run's artifact list
