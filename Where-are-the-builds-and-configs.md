@@ -7,7 +7,7 @@
 - **This repo (vegas-releases):** only the promoted, published releases
 
 ## Why can't I find a config file on a release?
-Config artifacts (`vegas-config-*`) are uploaded as GitHub Actions artifacts by the WCP build workflow. They are not release assets — they don't appear on release pages and they expire after ~90 days. If you need one, take it from the latest successful **WCP Build** run on Vegas-Private while it's still fresh, or wait for the next release (releases always carry the current config as an asset).
+Config artifacts (`vegas-config-*`) are uploaded as GitHub Actions artifacts by the WCP build workflow. They are not release assets — they don't appear on release pages and they expire after ~90 days. If you need one, take it from the latest successful **WCP Build** run on Vegas while it's still fresh, or wait for the next release (releases always carry the current config as an asset).
 
 ## Downloads workaround
 If the artifact you need is missing from a release on this repo:

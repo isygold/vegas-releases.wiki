@@ -2,7 +2,7 @@
 
 **VEGAS** is a performance fork of DXVK (GPLAsync backport) tuned for **Qualcomm Adreno GPUs** on Android emulation (Star Emulator / Winlator): async shader compilation, FSR 1.0 upscaling, motion-compensated framegen, TBDR-aware governor.
 
-> **Where to get files:** all builds and artifacts (including `vegas-config-*` `dxvk.conf`) are stationed on **github.com/isygold/Vegas** (Actions tab) **before** they are promoted to releases here. If a file isn't attached to a release on this repo, check Vegas-Private first.
+> **Where to get files:** all builds and artifacts (including `vegas-config-*` `dxvk.conf`) are stationed on **github.com/isygold/Vegas** (Actions tab) **before** they are promoted to releases here. If a file isn't attached to a release on this repo, check Vegas first.
 
 ## Quickstart (2 steps)
 
